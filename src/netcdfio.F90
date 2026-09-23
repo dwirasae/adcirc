@@ -5756,8 +5756,9 @@ contains
       call check_err(iret)
 
 ! BEG DW:  A time stamps of inline SAL data in HS file
+
       if (CInlineSAL .or. InlineSALFields) then
-!      type(nodalData) :: zetasaltm0, zetasaltm1, zetasaltm2
+!     type(nodalData) :: zetasaltm0, zetasaltm1, zetasaltm2
 !     zetasaltm0 1 : total water depth at t = tm
          hs%zetasaltm0%nodal_data_dims(1) = hs%myMesh%num_nodes_dim_id
          hs%zetasaltm0%nodal_data_dims(2) = hs%myTime%timenc_dim_id
@@ -5847,7 +5848,6 @@ contains
                              'time_stamp_of_SAL_at_tm2')
          call check_err(iret)
       end if
-! END DW
 
 !     define time attributes
       call defineTimeAttributes(hs%ncid, hs%myTime)

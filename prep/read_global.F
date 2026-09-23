@@ -1588,7 +1588,7 @@ C                WRITE(6,9911) XEL(I), YEL(I), STATNAME(I)
 !                 call parse(STATLINE, LVAR)
                   call parse(STAELOC(I), LVAR)
 
-                  PRINT*, LVAR(1), LVAR(2)
+!                  PRINT*, LVAR(1), LVAR(2)
                   read(LVAR(1),*)SLEL(I)
                   read(LVAR(2),*)SFEL(I)
                   STATNAME(I)=LVAR(3)

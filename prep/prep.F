@@ -9223,7 +9223,6 @@ C     Create NetCDF hotstart files if NetCDF was specified.
          ! must init both hotstart files ... there is not enough information
          ! available to determine if they will both be needed
 
-         PRINT*, "**** use_inline_sal = ", use_inline_sal ;
          IF ((IHOT.ne.367).and.(IHOT.ne.567)) THEN
             Elev1Descript % file_name = 'fort.67'
             CALL initNetCDFHotstart(lun=67, Elev1Descript =
